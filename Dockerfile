@@ -3,7 +3,7 @@
 # One image, two roles (compose picks the command): `collect` and `web`.
 # Base image pinned by digest, Python dependencies pinned by hash (requirements.lock).
 
-ARG PYTHON_IMAGE=python:3.15-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
+ARG PYTHON_IMAGE=python:3.15-slim-trixie@sha256:614f36057c9e5cc2d5e0f537d9e6986170e27bc010d05aefe969ab3e11da9f5f
 
 FROM ${PYTHON_IMAGE} AS build
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_NO_CACHE_DIR=1
