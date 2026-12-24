@@ -9,7 +9,7 @@ dependencies = [
   "goodwe==0.4.10",
   "fastapi==0.168.4",
   "starlette==1.10.0",
-  "uvicorn==0.54.0",
+  "uvicorn==0.58.0",
   "prometheus-client==0.27.0",
   "httpx==0.29.0",
 ]
