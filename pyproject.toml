@@ -8,7 +8,7 @@ requires-python = ">=3.12"
 dependencies = [
   "goodwe==0.4.10",
   "fastapi==0.168.5",
-  "starlette==1.10.0",
+  "starlette==1.11.1",
   "uvicorn==0.58.0",
   "prometheus-client==0.27.0",
   "httpx==0.29.0",
